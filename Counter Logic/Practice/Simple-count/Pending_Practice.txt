@@ -1,0 +1,11 @@
+1. Count even numbers
+    - You solve by using Traversal Pattern only
+    - Apply Streams(Funtional Style), Bit Manupulation. 
+2. frequency count of each element:
+    - solve by using hash table, streams, hashset
+
+### Conditional Counting
+    - Count elements greater than K
+    - Count elements less than K
+    - Count elements within range [L, R]
+    - Count words longer than K characters

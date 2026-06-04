@@ -1,0 +1,12 @@
+### Counting Logic patterns
+    - It is not offical DSA rules or patterns
+    - It is common counting logic or template, so i categorize them into 7 templates 
+    - The 7 counting patterns are 
+        - Simple counting: staisfy condition, in code condition is fixed
+        - frequency counting: counting how many times each value appear
+        - conditional counting: staisfy condition(this condition is not static like simple counting, it's dynamic condition means condition changes)
+        - running count: maintain count while traversing and update it's count
+        - prefix count: it's comes under prefix pattern, so i update this after learning prefex/suffix pattern
+        - sliding window count: it's comes under sliding window pattern, i update this after learning sliding window
+        - pair/subarray count: i am counting pair or subarray then this template apply
+    - I am again saying this 7 patterns are not fixed, you can varients or combinations of counting patterns but this 7 patterns are common ones and if you able to find correct situation and apply the given 7 patterns then you also solve those counting varients or combination because these 7 patterns you can assume like parents
