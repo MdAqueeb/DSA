@@ -1,9 +1,9 @@
 1. Count even numbers
     - You solve by using Traversal Pattern only
     - Apply Streams(Funtional Style), Bit Manupulation. 
-2. frequency count of each element:
+2. frequency count Pattern:
     - solve by using hash table, streams, hashset
-
+    - I will Cover this After Learning Arrays, Strings and hashing DS
 ### Conditional Counting
     - Count elements greater than K
     - Count elements less than K

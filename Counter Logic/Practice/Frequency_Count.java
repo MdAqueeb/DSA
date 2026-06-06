@@ -1,3 +1,5 @@
+// I will cover this frequency count pattern after covering DS: Array, string and Hashing DS
+
 public class Frequency_Count {
     public static void main(String[] args) {
         int[] arr = {1, 2, 3, 4, 5, 6};
@@ -11,6 +13,6 @@ public class Frequency_Count {
             return -1; // or throw an exception based on your requirements
         }
         // use hashtable to store, if duplicate is there then increase the count.
-        
+        return 0;
     }
 }
