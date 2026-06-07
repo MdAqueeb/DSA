@@ -49,4 +49,11 @@
         - DS: For output no need DS for this problem
         - Technique: Iterate single loop, edge case: min value single element of array(because there are L & R), for iteration i use while loop(i am using two pointers), 
         - Time & Space complexity: Time-O(n) & Space-O(1) 
+        My plan: 
+            - If L & R both are same then return 1 and array size is 1 and comes between L&R then 1 other wise -1;
+            - I create two vars and iterate if l == L and r == R then i stop because both element matches (not index), then i return r-l+1; 
+            - Note: i don't know it is in sorted order? and it presents duplicate?
+        **What i don't know**: 
+            - I don't know i can use streams or any other advance concept for coding style enhancement
+            - I can use better patterns or Algorithms etc for optimize time & space complexity or code style enhancement?
 

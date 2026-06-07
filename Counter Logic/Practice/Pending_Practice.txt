@@ -6,6 +6,7 @@
     - I will Cover this After Learning Arrays, Strings and hashing DS
 ### Conditional Counting
     - Count elements greater than K
-    - Count elements less than K
-    - Count elements within range [L, R]
-    - Count words longer than K characters
+        - by using streams complete the task
+    - Count Words With Length Greater Than N
+        - practice by using streams 
+        
